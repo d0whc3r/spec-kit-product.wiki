@@ -1,6 +1,6 @@
 # Contributing
 
-The full developer guide lives at [CONTRIBUTING.md](../CONTRIBUTING.md) in
+The full developer guide lives at [CONTRIBUTING.md](https://github.com/d0whc3r/spec-kit-product/blob/main/CONTRIBUTING.md) in
 the repo root. This page summarises the most common contributor flows.
 
 ## Set up
@@ -89,7 +89,7 @@ If you change a style rule, update **all** of these in the same commit:
 3. The relevant command body under `commands/speckit.product.*.md`.
 4. `.github/scripts/lint-content.sh`.
 
-This is enforced by review, not by the pipeline. See [Style Guide](Style-Guide.md).
+This is enforced by review, not by the pipeline. See [Style Guide](Style-Guide).
 
 ## Adding a new command
 

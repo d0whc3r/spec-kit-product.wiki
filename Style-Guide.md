@@ -21,7 +21,7 @@ in the release pipeline enforces them too.
    list under a `Then`.
 
 4. **Mandatory sections appear in canonical order.**
-   Each command has a fixed section order documented in [Commands](Commands.md).
+   Each command has a fixed section order documented in [Commands](Commands).
    Reordering, renaming, or merging mandatory sections is a checklist failure.
 
 5. **Optional sections appear only when the source has relevant content.**
@@ -73,4 +73,4 @@ commit:
 
 Plus the relevant command body under `commands/speckit.product.*.md`.
 
-See [Contributing](Contributing.md) for the full release coupling.
+See [Contributing](Contributing) for the full release coupling.

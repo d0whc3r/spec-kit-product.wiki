@@ -1,15 +1,15 @@
 **Product Spec Extension**
 
-- [Home](Home.md)
-- [Getting Started](Getting-Started.md)
-- [Commands](Commands.md)
-- [Workflow](Workflow.md)
-- [Examples](Examples.md)
-- [Style Guide](Style-Guide.md)
-- [Troubleshooting](Troubleshooting.md)
-- [FAQ](FAQ.md)
-- [Architecture](Architecture.md)
-- [Contributing](Contributing.md)
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Commands](Commands)
+- [Workflow](Workflow)
+- [Examples](Examples)
+- [Style Guide](Style-Guide)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+- [Architecture](Architecture)
+- [Contributing](Contributing)
 
 ---
 

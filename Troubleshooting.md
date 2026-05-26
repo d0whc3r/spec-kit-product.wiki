@@ -104,4 +104,4 @@ When the commands refuse with a code you cannot resolve, file a bug with:
 Use the bug template: <https://github.com/d0whc3r/spec-kit-product/issues/new?template=bug_report.yml>.
 
 For security issues, use private vulnerability reporting instead. See
-[SECURITY.md](../SECURITY.md).
+[SECURITY.md](https://github.com/d0whc3r/spec-kit-product/blob/main/SECURITY.md).

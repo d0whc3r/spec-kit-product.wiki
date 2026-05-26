@@ -9,15 +9,15 @@ English with a strict no em dash style.
 
 | Page                                       | When to read                                                       |
 | ------------------------------------------ | ------------------------------------------------------------------ |
-| [Getting Started](Getting-Started.md)      | First install, zero to first generated artifact in five minutes.   |
-| [Commands](Commands.md)                    | Deep reference for the four `/speckit.product.*` commands.         |
-| [Workflow](Workflow.md)                    | Input and output flow, recommended order, the `product/` layout.   |
-| [Examples](Examples.md)                    | Sample `spec.md` input and the four artifacts it produces.         |
-| [Style Guide](Style-Guide.md)              | The voice rules every generated artifact enforces.                 |
-| [Troubleshooting](Troubleshooting.md)      | Error codes, refusals, common breakages and their fixes.           |
-| [FAQ](FAQ.md)                              | Conceptual questions and design rationale.                         |
-| [Architecture](Architecture.md)            | How the extension is wired across Claude, Copilot, Codex, Spec Kit. |
-| [Contributing](Contributing.md)            | Repo layout, dev install, release pipeline.                        |
+| [Getting Started](Getting-Started)      | First install, zero to first generated artifact in five minutes.   |
+| [Commands](Commands)                    | Deep reference for the four `/speckit.product.*` commands.         |
+| [Workflow](Workflow)                    | Input and output flow, recommended order, the `product/` layout.   |
+| [Examples](Examples)                    | Sample `spec.md` input and the four artifacts it produces.         |
+| [Style Guide](Style-Guide)              | The voice rules every generated artifact enforces.                 |
+| [Troubleshooting](Troubleshooting)      | Error codes, refusals, common breakages and their fixes.           |
+| [FAQ](FAQ)                              | Conceptual questions and design rationale.                         |
+| [Architecture](Architecture)            | How the extension is wired across Claude, Copilot, Codex, Spec Kit. |
+| [Contributing](Contributing)            | Repo layout, dev install, release pipeline.                        |
 
 ## The four commands at a glance
 

@@ -117,8 +117,8 @@ By default each command reads the active feature pointer at
 
 ## What next
 
-- Skim [Commands](Commands.md) for the full reference of each command.
-- Read [Examples](Examples.md) to see a real `spec.md` and the four artifacts
+- Skim [Commands](Commands) for the full reference of each command.
+- Read [Examples](Examples) to see a real `spec.md` and the four artifacts
   it produces.
-- Read [Style Guide](Style-Guide.md) to understand the voice rules.
-- When something refuses to run, jump to [Troubleshooting](Troubleshooting.md).
+- Read [Style Guide](Style-Guide) to understand the voice rules.
+- When something refuses to run, jump to [Troubleshooting](Troubleshooting).

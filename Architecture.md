@@ -142,7 +142,7 @@ The pipeline-owned fields in `catalog.json` (`version`, `download_url`,
 `requires.speckit_version`, `updated_at`, `created_at`) are updated by CI
 on every release. Do not edit them by hand.
 
-See [Contributing](Contributing.md) for the full release procedure.
+See [Contributing](Contributing) for the full release procedure.
 
 ## Constitution
 
