@@ -33,35 +33,35 @@ will produce garbage downstream, so the command refuses early.
 
 ## The slash command does not appear in my assistant
 
-1. Confirm the extension is registered:
-   ```bash
-   cat .specify/extensions/.registry
-   ```
-   You should see a `product` entry.
-2. Confirm extension files are present:
-   ```bash
-   ls .specify/extensions/product
-   ```
-   You should see `extension.yml`, `commands/`, `templates/`.
-3. Restart the host agent. Some agents cache the slash command surface at
-   startup. Open a new chat or reload the agent's window.
-4. If it still does not appear, try a fresh install:
-   ```bash
-   specify extension upgrade product
-   ```
+1.  Confirm the extension is registered:
+    ```bash
+    cat .specify/extensions/.registry
+    ```
+    You should see a `product` entry.
+2.  Confirm extension files are present:
+    ```bash
+    ls .specify/extensions/product
+    ```
+    You should see `extension.yml`, `commands/`, `templates/`.
+3.  Restart the host agent. Some agents cache the slash command surface at
+    startup. Open a new chat or reload the agent's window.
+4.  If it still does not appear, try a fresh install:
+    ```bash
+    specify extension upgrade product
+    ```
 
 ## Output does not match the style rules
 
 Walk the relevant section of `product/checklist.md`. Any failed Required
 item is the regenerate signal. Common causes:
 
-- Em dashes in the source `spec.md`. The generator copies content; if the
-  source has an em dash, the output can carry it. Remove em dashes from the
-  source first.
-- The source contains framework or language names that bled into the
-  product-facing artifact. Edit the source to push those into `plan.md` (the
-  engineering plan) and out of `spec.md` (the product spec).
-- Optional sections appeared as empty stubs. Remove them, or regenerate.
+*   Em dashes in the source `spec.md`. The generator copies content; if the
+    source has an em dash, the output can carry it. Remove em dashes from the
+    source first.
+*   The source contains framework or language names that bled into the
+    product-facing artifact. Edit the source to push those into `plan.md` (the
+    engineering plan) and out of `spec.md` (the product spec).
+*   Optional sections appeared as empty stubs. Remove them, or regenerate.
 
 ## "detected non English content"
 
@@ -93,13 +93,13 @@ question, not refuse.
 
 When the commands refuse with a code you cannot resolve, file a bug with:
 
-- Extension version: `grep version extension.yml` or
-  `cat .specify/extensions/product/extension.yml | grep version`.
-- Spec Kit core version: `specify --version`.
-- Host agent name and version.
-- The exact command invocation.
-- The minimal `spec.md` / `plan.md` that reproduces it.
-- The exact error string the command emitted.
+*   Extension version: `grep version extension.yml` or
+    `cat .specify/extensions/product/extension.yml | grep version`.
+*   Spec Kit core version: `specify --version`.
+*   Host agent name and version.
+*   The exact command invocation.
+*   The minimal `spec.md` / `plan.md` that reproduces it.
+*   The exact error string the command emitted.
 
 Use the bug template: <https://github.com/d0whc3r/spec-kit-product/issues/new?template=bug_report.yml>.
 

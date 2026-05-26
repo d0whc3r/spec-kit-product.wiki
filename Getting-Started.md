@@ -4,15 +4,15 @@ Five minutes from zero to a generated product artifact.
 
 ## Prerequisites
 
-- Spec Kit `>= 0.2.0` initialized in your project. Verify with:
-  ```bash
-  specify --version
-  ls .specify
-  ```
-- A host AI agent: Claude Code, GitHub Copilot, Codex, or any Spec Kit-aware
-  assistant.
-- A feature directory under `specs/` with a populated `spec.md` and (for the
-  `plan` and `design` commands) a populated `plan.md`.
+*   Spec Kit `>= 0.2.0` initialized in your project. Verify with:
+    ```bash
+    specify --version
+    ls .specify
+    ```
+*   A host AI agent: Claude Code, GitHub Copilot, Codex, or any Spec Kit-aware
+    assistant.
+*   A feature directory under `specs/` with a populated `spec.md` and (for the
+    `plan` and `design` commands) a populated `plan.md`.
 
 If you do not have a Spec Kit project yet:
 
@@ -72,8 +72,8 @@ Run the lightest command first to validate direction:
 
 This reads the active feature's `spec.md` and writes:
 
-- `specs/<feature-dir>/product/00-info.md`
-- `specs/<feature-dir>/product/checklist.md`
+*   `specs/<feature-dir>/product/00-info.md`
+*   `specs/<feature-dir>/product/checklist.md`
 
 Open `00-info.md`. It is one rendered page or less, written for any
 stakeholder, with no implementation detail. If something looks wrong, edit
@@ -117,8 +117,8 @@ By default each command reads the active feature pointer at
 
 ## What next
 
-- Skim [Commands](Commands) for the full reference of each command.
-- Read [Examples](Examples) to see a real `spec.md` and the four artifacts
-  it produces.
-- Read [Style Guide](Style-Guide) to understand the voice rules.
-- When something refuses to run, jump to [Troubleshooting](Troubleshooting).
+*   Skim [Commands](Commands) for the full reference of each command.
+*   Read [Examples](Examples) to see a real `spec.md` and the four artifacts
+    it produces.
+*   Read [Style Guide](Style-Guide) to understand the voice rules.
+*   When something refuses to run, jump to [Troubleshooting](Troubleshooting).

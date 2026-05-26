@@ -40,7 +40,7 @@ surfaced as open product questions in the output, never silently resolved.
 
 ## External links
 
-- Repository: <https://github.com/d0whc3r/spec-kit-product>
-- Issues: <https://github.com/d0whc3r/spec-kit-product/issues>
-- Discussions: <https://github.com/d0whc3r/spec-kit-product/discussions>
-- Spec Kit core: <https://github.com/github/spec-kit>
+*   Repository: <https://github.com/d0whc3r/spec-kit-product>
+*   Issues: <https://github.com/d0whc3r/spec-kit-product/issues>
+*   Discussions: <https://github.com/d0whc3r/spec-kit-product/discussions>
+*   Spec Kit core: <https://github.com/github/spec-kit>

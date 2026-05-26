@@ -16,9 +16,9 @@ quality checklist.
 
 No. Stop at the level of detail your audience needs.
 
-- A small change that only needs stakeholder buy-in: just `/speckit.product.info`.
-- A full feature definition: `info` plus `spec`.
-- A feature in active build: add `plan` and `design`.
+*   A small change that only needs stakeholder buy-in: just `/speckit.product.info`.
+*   A full feature definition: `info` plus `spec`.
+*   A feature in active build: add `plan` and `design`.
 
 Each command stands alone. The four outputs do not depend on each other,
 only on the canonical `spec.md` and `plan.md`.
