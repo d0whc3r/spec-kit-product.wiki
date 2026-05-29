@@ -16,8 +16,7 @@ English with a strict no em dash style.
 | [Style Guide](Style-Guide)         | The voice rules every generated artifact enforces.               |
 | [Troubleshooting](Troubleshooting) | Error codes, refusals, common breakages and their fixes.         |
 | [FAQ](FAQ)                         | Conceptual questions and design rationale.                       |
-| [Architecture](Architecture)       | How the extension is structured and how it ships.                |
-| [Contributing](Contributing)       | Repo layout, dev install, release pipeline.                      |
+| [Architecture](Architecture)       | How the extension works when you run a command.                  |
 
 ## The four commands at a glance
 
