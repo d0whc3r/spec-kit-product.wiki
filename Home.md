@@ -7,16 +7,17 @@ English with a strict no em dash style.
 
 ## Start here
 
-| Page                                  | When to read                                                     |
-| ------------------------------------- | ---------------------------------------------------------------- |
-| [Getting Started](Getting-Started) | First install, zero to first generated artifact in five minutes. |
-| [Commands](Commands)               | Deep reference for the four `/speckit.product.*` commands.       |
-| [Workflow](Workflow)               | Input and output flow, recommended order, the `product/` layout. |
-| [Examples](Examples)               | Sample `spec.md` input and the four artifacts it produces.       |
-| [Style Guide](Style-Guide)         | The voice rules every generated artifact enforces.               |
-| [Troubleshooting](Troubleshooting) | Error codes, refusals, common breakages and their fixes.         |
-| [FAQ](FAQ)                         | Conceptual questions and design rationale.                       |
-| [Architecture](Architecture)       | How the extension works when you run a command.                  |
+| Page                                  | When to read                                                                                     |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [Getting Started](Getting-Started) | First install, zero to first generated artifact in five minutes.                                 |
+| [Commands](Commands)               | Deep reference for the four `/speckit.product.*` commands.                                       |
+| [Workflow](Workflow)               | Input and output flow, recommended order, the `product/` layout.                                 |
+| [Examples](Examples)               | Sample `spec.md` input and the four artifacts it produces.                                       |
+| [Style Guide](Style-Guide)         | The voice rules every generated artifact enforces.                                               |
+| [Diagrams](Diagrams)               | How diagrams and optional sections are generated, and the value gate that keeps them meaningful. |
+| [Troubleshooting](Troubleshooting) | Error codes, refusals, common breakages and their fixes.                                         |
+| [FAQ](FAQ)                         | Conceptual questions and design rationale.                                                       |
+| [Architecture](Architecture)       | How the extension works when you run a command.                                                  |
 
 ## The four commands at a glance
 

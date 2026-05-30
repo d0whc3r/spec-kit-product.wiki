@@ -6,6 +6,7 @@
 *   [Workflow](Workflow)
 *   [Examples](Examples)
 *   [Style Guide](Style-Guide)
+*   [Diagrams](Diagrams)
 *   [Troubleshooting](Troubleshooting)
 *   [FAQ](FAQ)
 *   [Architecture](Architecture)
